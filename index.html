@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NV Casino — 150% + 50 FS ♡</title>
+  <meta name="description" content="NV Casino: 150% + 50 FS na Extra Juicy. Minimalny depozyt 10 € / 40 zł." />
+  <meta name="theme-color" content="#08080a" />
+  <link rel="icon" href="assets/favicon-nv.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700;900&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    try {
+      if (sessionStorage.getItem("age18") === "1") document.documentElement.classList.add("age-ok");
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" hidden aria-hidden="true" width="0" height="0">
+    <symbol id="i-click" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11.5V5.8a1.6 1.6 0 0 1 3.2 0V12"/><path d="M12.2 11.2V8.6a1.4 1.4 0 0 1 2.8 0V13"/><path d="M15 12.2v-.8a1.3 1.3 0 0 1 2.6 0V15c0 3-2 5.2-5 5.2-2.4 0-4-.8-5.2-2.4L5 14.6a1.5 1.5 0 0 1 2.2-2l1.8 1.4"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.2"/><path d="M5.5 19.2c1.2-3 3.4-4.4 6.5-4.4s5.3 1.4 6.5 4.4"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5h14.5A2.5 2.5 0 0 1 21 11v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-9.5Z"/><path d="M4 8.5 6.2 5.8A2 2 0 0 1 7.7 5H16"/><circle cx="16.5" cy="14.5" r="1"/></symbol>
+    <symbol id="i-pack" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5 12 4l8 4.5v7L12 20l-8-4.5v-7Z"/><path d="M12 12.2 20 8.5M12 12.2V20M12 12.2 4 8.5"/></symbol>
+    <symbol id="i-steps" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18h5v-4h5V9h6"/></symbol>
+    <symbol id="i-faq" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M9.6 9.4a2.4 2.4 0 1 1 3.5 2.1c-.7.4-1.1 1-1.1 1.7V14"/><path d="M12 17h.01"/></symbol>
+  </svg>
+  <div class="mesh" aria-hidden="true"></div>
+  <div class="hearts" aria-hidden="true">
+    <span>♡</span><span>♥</span><span class="sparkle">✦</span><span>♡</span><span class="sparkle">✧</span>
+    <span>♥</span><span>♡</span><span class="sparkle">✦</span><span>♥</span><span class="sparkle">✧</span>
+    <span>♡</span><span>♥</span>
+  </div>
+  <div class="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+    <div class="gate-bg" aria-hidden="true">
+      <img src="assets/banner.png" alt="" width="1983" height="793" />
+    </div>
+    <div class="gate-card">
+      <div class="gate-heart" aria-hidden="true">♡</div>
+      <img class="gate-logo" src="assets/logo-nv.webp" alt="NV Casino" width="540" height="100" />
+      <p class="kicker" data-i18n="gate.kicker">Wejście ♡</p>
+      <div class="gate-mark" id="gate-title">18+</div>
+      <p class="gate-lead" data-i18n="gate.lead">Hazard może uzależniać. Ta strona jest tylko dla osób, które ukończyły 18 lat.</p>
+      <div class="gate-actions">
+        <button type="button" class="btn btn-pink btn-lg" data-gate="enter" data-i18n="gate.enter">Wchodzę, mam 18+ ♡</button>
+        <button type="button" class="btn btn-ghost btn-lg" data-gate="leave" data-i18n="gate.leave">Nie mam 18 lat</button>
+      </div>
+      <p class="gate-denied" data-i18n="gate.denied">Dostęp zamknięty. Wróć, gdy skończysz 18 lat ♡</p>
+      <div class="lang-switch gate-lang" role="group" aria-label="Language">
+        <button type="button" class="is-active" data-lang="pl">PL</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+    </div>
+  </div>
+  <header class="topbar" inert>
+    <a class="brand" href="#top">
+      <img src="assets/logo-nv.webp" alt="NV Casino" width="540" height="100" />
+    </a>
+    <nav class="topnav">
+      <a href="#pakiet"><svg class="ico"><use href="#i-pack"/></svg><span data-i18n="nav.pack">Oferta</span></a>
+      <a href="#jak"><svg class="ico"><use href="#i-steps"/></svg><span data-i18n="nav.how">Jak odebrać</span></a>
+      <a href="#faq"><svg class="ico"><use href="#i-faq"/></svg><span data-i18n="nav.faq">FAQ</span></a>
+    </nav>
+    <div class="top-actions">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="is-active" data-lang="pl">PL</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+      <a class="btn btn-pink" href="https://swiftfall.com/26212/29327?lp=00" target="_blank" rel="noopener noreferrer" data-i18n="cta.register">Odbierz bonus ♡</a>
+    </div>
+  </header>
+
+  <main id="top" inert>
+    <section class="hero">
+      <p class="kicker" data-i18n="hero.eyebrow">Bonus powitalny ♡</p>
+      <h1 data-i18n="hero.title">150% + 50 FS</h1>
+      <p class="lead" data-i18n="hero.lead">Extra Juicy od pierwszej wpłaty. Minimalny depozyt 10 € / 40 zł.</p>
+      <a class="btn btn-pink btn-lg" href="https://swiftfall.com/26212/29327?lp=00" target="_blank" rel="noopener noreferrer" data-i18n="cta.claim">Odbierz 150% + 50 FS ♡</a>
+    </section>
+
+    <figure class="banner">
+      <img src="assets/banner.png" alt="" width="1983" height="793" />
+    </figure>
+
+    <section class="section" id="pakiet">
+      <p class="kicker" data-i18n="pack.eyebrow">Oferta ♡</p>
+      <h2 data-i18n="pack.title">Twój bonus w NV Casino</h2>
+      <p class="lead" data-i18n="pack.lead">150% + 50 FS na Extra Juicy. Wystarczy 10 € / 40 zł.</p>
+      <div class="deposit-grid">
+        <span class="join-h" aria-hidden="true"></span>
+        <span class="join-v" aria-hidden="true"></span>
+        <span class="join-dot" aria-hidden="true"></span>
+        <article class="card card--hot">
+          <div class="card-top">
+            <span>01</span>
+            <em data-i18n="dep1.tag">Bonus</em>
+          </div>
+          <h3 data-i18n="dep1.title">Pierwsza wpłata</h3>
+          <p class="value">150%</p>
+          <div class="chips"><span data-i18n="dep1.chip">Extra Juicy</span></div>
+        </article>
+        <article class="card">
+          <div class="card-top"><span>02</span></div>
+          <h3 data-i18n="dep2.title">Free spiny</h3>
+          <p class="value">50 FS</p>
+          <div class="chips"><span data-i18n="dep2.chip">Extra Juicy</span></div>
+        </article>
+        <article class="card">
+          <div class="card-top"><span>03</span></div>
+          <h3 data-i18n="dep3.title">Minimalny depozyt</h3>
+          <p class="value">10 € <small data-i18n="dep3.cap">40 zł</small></p>
+        </article>
+        <article class="card">
+          <div class="card-top"><span>04</span></div>
+          <h3 data-i18n="dep4.title">Gra</h3>
+          <p class="value value--game" data-i18n="dep4.value">Extra Juicy</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="jak">
+      <p class="kicker" data-i18n="steps.eyebrow">Kroki ♡</p>
+      <h2 data-i18n="steps.title">Jak odebrać</h2>
+      <ol class="steps">
+        <li>
+          <span class="step-ico" aria-hidden="true"><svg class="ico"><use href="#i-click"/></svg></span>
+          <div>
+            <h3 data-i18n="steps.1t">Wejdź przez przycisk</h3>
+            <p data-i18n="steps.1p">Otwierasz NV Casino z tą ofertą partnerską.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-ico" aria-hidden="true"><svg class="ico"><use href="#i-user"/></svg></span>
+          <div>
+            <h3 data-i18n="steps.2t">Załóż konto</h3>
+            <p data-i18n="steps.2p">Rejestracja i weryfikacja 18+ są u operatora.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-ico" aria-hidden="true"><svg class="ico"><use href="#i-card"/></svg></span>
+          <div>
+            <h3 data-i18n="steps.3t">Wybierz Extra Juicy</h3>
+            <p data-i18n="steps.3p">Odbierz bonus powitalny przed wpłatą.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-ico" aria-hidden="true"><svg class="ico"><use href="#i-wallet"/></svg></span>
+          <div>
+            <h3 data-i18n="steps.4t">Wpłać i zagraj</h3>
+            <p data-i18n="steps.4p">Min. 10 € / 40 zł — aktywuj 150% + 50 FS.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section" id="faq">
+      <p class="kicker">FAQ ♡</p>
+      <h2 data-i18n="faq.title">Krótko</h2>
+      <div class="faq">
+        <details open>
+          <summary data-i18n="faq.q1">Co dostaję na start?</summary>
+          <p data-i18n="faq.a1">150% bonusu i 50 FS na Extra Juicy po pierwszej wpłacie.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q2">Jaki jest minimalny depozyt?</summary>
+          <p data-i18n="faq.a2">10 € lub 40 zł. Poniżej tej kwoty bonus nie zostanie aktywowany.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q3">Gdzie zakładam konto?</summary>
+          <p data-i18n="faq.a3">W NV Casino, po różowym przycisku. Ta strona tylko pokazuje ofertę.</p>
+        </details>
+      </div>
+      <a class="btn btn-pink btn-lg section-cta" href="https://swiftfall.com/26212/29327?lp=00" target="_blank" rel="noopener noreferrer" data-i18n="cta.claim150">Odbierz 150% + 50 FS ♡</a>
+    </section>
+  </main>
+
+  <footer class="footer" inert>
+    <div class="age">18+</div>
+    <p data-i18n="footer.legal">Graj z umiarem i dbaj o siebie ♡ Hazard może uzależniać. 18+. Warunki i obroty u operatora. Strona partnerska NV Casino.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
