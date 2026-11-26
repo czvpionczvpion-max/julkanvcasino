@@ -12,11 +12,6 @@
       "hero.eyebrow": "Bonus powitalny ♡",
       "hero.title": "150% + 50 FS",
       "hero.lead": "Extra Juicy od pierwszej wpłaty. Minimalny depozyt 10 € / 40 zł.",
-      "gate.kicker": "Wejście ♡",
-      "gate.lead": "Hazard może uzależniać. Ta strona jest tylko dla osób, które ukończyły 18 lat.",
-      "gate.enter": "Wchodzę, mam 18+ ♡",
-      "gate.leave": "Nie mam 18 lat",
-      "gate.denied": "Dostęp zamknięty. Wróć, gdy skończysz 18 lat ♡",
       "pack.eyebrow": "Oferta ♡",
       "pack.title": "Twój bonus w NV Casino",
       "pack.lead": "150% + 50 FS na Extra Juicy. Wystarczy 10 € / 40 zł.",
@@ -60,11 +55,6 @@
       "hero.eyebrow": "Welcome bonus ♡",
       "hero.title": "150% + 50 FS",
       "hero.lead": "Extra Juicy from your first deposit. Minimum deposit €10 / PLN 40.",
-      "gate.kicker": "Entry ♡",
-      "gate.lead": "Gambling can be addictive. This page is only for people aged 18 or over.",
-      "gate.enter": "Enter, I'm 18+ ♡",
-      "gate.leave": "I'm under 18",
-      "gate.denied": "Access closed. Come back when you turn 18 ♡",
       "pack.eyebrow": "Offer ♡",
       "pack.title": "Your bonus at NV Casino",
       "pack.lead": "150% + 50 FS on Extra Juicy. Just €10 / PLN 40.",
@@ -134,32 +124,6 @@
   buttons.forEach((btn) => {
     btn.addEventListener("click", () => setLang(btn.getAttribute("data-lang")));
   });
-
-  const gate = document.querySelector(".gate");
-  const shell = document.querySelectorAll(".topbar, main, .footer");
-
-  function unlock() {
-    document.documentElement.classList.add("age-ok");
-    shell.forEach((el) => el.removeAttribute("inert"));
-  }
-
-  if (document.documentElement.classList.contains("age-ok")) {
-    unlock();
-  } else if (gate) {
-    const enter = gate.querySelector("[data-gate='enter']");
-    if (enter) enter.focus();
-    gate.addEventListener("click", (event) => {
-      const btn = event.target.closest("[data-gate]");
-      if (!btn) return;
-      if (btn.getAttribute("data-gate") === "enter") {
-        try { sessionStorage.setItem("age18", "1"); } catch (e) {}
-        gate.classList.add("is-out");
-        window.setTimeout(unlock, 420);
-      } else {
-        gate.classList.add("is-denied");
-      }
-    });
-  }
 
   apply();
 })();

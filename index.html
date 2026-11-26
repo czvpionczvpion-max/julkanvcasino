@@ -11,11 +11,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700;900&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-  <script>
-    try {
-      if (sessionStorage.getItem("age18") === "1") document.documentElement.classList.add("age-ok");
-    } catch (e) {}
-  </script>
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" hidden aria-hidden="true" width="0" height="0">
@@ -33,28 +28,7 @@
     <span>♥</span><span>♡</span><span class="sparkle">✦</span><span>♥</span><span class="sparkle">✧</span>
     <span>♡</span><span>♥</span>
   </div>
-  <div class="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
-    <div class="gate-bg" aria-hidden="true">
-      <img src="assets/banner.png" alt="" width="1983" height="793" />
-    </div>
-    <div class="gate-card">
-      <div class="gate-heart" aria-hidden="true">♡</div>
-      <img class="gate-logo" src="assets/logo-nv.webp" alt="NV Casino" width="540" height="100" />
-      <p class="kicker" data-i18n="gate.kicker">Wejście ♡</p>
-      <div class="gate-mark" id="gate-title">18+</div>
-      <p class="gate-lead" data-i18n="gate.lead">Hazard może uzależniać. Ta strona jest tylko dla osób, które ukończyły 18 lat.</p>
-      <div class="gate-actions">
-        <button type="button" class="btn btn-pink btn-lg" data-gate="enter" data-i18n="gate.enter">Wchodzę, mam 18+ ♡</button>
-        <button type="button" class="btn btn-ghost btn-lg" data-gate="leave" data-i18n="gate.leave">Nie mam 18 lat</button>
-      </div>
-      <p class="gate-denied" data-i18n="gate.denied">Dostęp zamknięty. Wróć, gdy skończysz 18 lat ♡</p>
-      <div class="lang-switch gate-lang" role="group" aria-label="Language">
-        <button type="button" class="is-active" data-lang="pl">PL</button>
-        <button type="button" data-lang="en">EN</button>
-      </div>
-    </div>
-  </div>
-  <header class="topbar" inert>
+  <header class="topbar">
     <a class="brand" href="#top">
       <img src="assets/logo-nv.webp" alt="NV Casino" width="540" height="100" />
     </a>
@@ -72,7 +46,7 @@
     </div>
   </header>
 
-  <main id="top" inert>
+  <main id="top">
     <section class="hero">
       <p class="kicker" data-i18n="hero.eyebrow">Bonus powitalny ♡</p>
       <h1 data-i18n="hero.title">150% + 50 FS</h1>
@@ -176,7 +150,7 @@
     </section>
   </main>
 
-  <footer class="footer" inert>
+  <footer class="footer">
     <div class="age">18+</div>
     <p data-i18n="footer.legal">Graj z umiarem i dbaj o siebie ♡ Hazard może uzależniać. 18+. Warunki i obroty u operatora. Strona partnerska NV Casino.</p>
   </footer>
